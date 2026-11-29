@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["WZSJ2Y4AQB.com.vin.cubemosaic"],
+        "components": [
+          { "/": "/join", "comment": "A builder's card: the code is after #" },
+          { "/": "/join/", "comment": "The same, with a trailing slash" }
+        ]
+      }
+    ]
+  }
+}

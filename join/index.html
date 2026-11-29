@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<title>Join the build · Cube Mosaic</title>
+<meta name="description" content="Your part of a cube mosaic, cube by cube.">
+<link rel="stylesheet" href="join.css">
+</head>
+<body>
+<main id="app">
+  <header class="top">
+    <p class="brand">Cube Mosaic</p>
+    <h1 id="title">Join the build</h1>
+    <p id="subtitle" class="muted"></p>
+  </header>
+
+  <section id="error" class="card error" hidden>
+    <h2>This code can't be read</h2>
+    <p id="error-reason" class="muted"></p>
+    <p>Scan the QR code on your builder card again, or ask the person who made the picture for a new one.</p>
+  </section>
+
+  <section id="build" hidden>
+    <section class="card">
+      <div class="row">
+        <h2>The whole picture</h2>
+        <label class="picker">I'm builder
+          <select id="zone-picker" aria-label="Your builder number"></select>
+        </label>
+      </div>
+      <canvas id="picture" role="img" aria-label="The whole picture, your part outlined"></canvas>
+      <p class="muted small">Your part is outlined. Cubes are labelled by row letter and column number, A1 at the top left.</p>
+    </section>
+
+    <section class="card">
+      <div class="row">
+        <h2 id="mine-title">Your cubes</h2>
+        <span id="progress-text" class="muted"></span>
+      </div>
+      <div class="progress" aria-hidden="true"><div id="progress-bar"></div></div>
+      <p class="muted small">Make each face as drawn, front face toward you, top row at the top. Tick a cube when it's done; this phone remembers.</p>
+      <ol id="cubes" class="cubes"></ol>
+    </section>
+
+    <section class="card app">
+      <h2>Step-by-step in 3D</h2>
+      <p class="muted">The free app shows every turn on a 3D cube, even if you've never solved one.</p>
+      <p class="buttons">
+        <a id="open-app" class="button secondary" href="#">Open in the app</a>
+        <a id="get-app" class="button" href="#" rel="noopener">Get the app for step-by-step 3D</a>
+      </p>
+    </section>
+  </section>
+</main>
+<script src="config.js"></script>
+<script src="cubemosaic.js"></script>
+<script src="join.js"></script>
+</body>
+</html>
